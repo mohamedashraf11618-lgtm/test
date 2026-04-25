@@ -36,3 +36,4 @@ $newPer->study();
 echo $newPer->age.'<br>';
 echo $newPer->name.'<br>';
 echo $newPer->address.'<br>';
+echo "hello";
